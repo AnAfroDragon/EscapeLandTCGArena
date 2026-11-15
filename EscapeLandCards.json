@@ -2423,6 +2423,46 @@
     ],
     "Set": "TGE"
   },
+  "HexlesGH": {
+    "id": "HexlesGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Hexles",
+        "type": "Basic",
+        "cost": 3,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/HexlesGH.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hexles",
+    "type": "Basic",
+    "cost": 3,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+  "RelictuskSN": {
+    "id": "RelictuskSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Relictusk",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RelictuskSN.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Relictusk",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
    "CAC-5": {
     "id": "CAC-5",
     "isToken": false,
