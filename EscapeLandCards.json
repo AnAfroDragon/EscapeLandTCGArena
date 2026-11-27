@@ -2826,6 +2826,226 @@
     ],
     "Set": "TGE"
   },
+    "OuridilloDR": {
+    "id": "OuridilloDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ouridillo",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/OuridilloDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ouridillo",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "QuestroRB": {
+    "id": "QuestroRB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Questro",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/QuestroRB.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Questro",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "QuestroRBA": {
+    "id": "QuestroRBA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Questro",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/QuestroRBA.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Questro",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "DrilloidRB": {
+    "id": "DrilloidRB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Drilloid",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DrilloidRB.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Drilloid",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "BeamoidRB": {
+    "id": "BeamoidRB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Beamoid",
+        "type": "Basic",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/BeamoidRB.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Beamoid",
+    "type": "Basic",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "ScrapchronRB": {
+    "id": "ScrapchronRB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Scrapchron",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ScrapchronRB.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Scrapchron",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "TrickynutSN": {
+    "id": "TrickynutSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Trickynut",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/TrickynutSN.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Trickynut",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "KodiaxeGH": {
+    "id": "KodiaxeGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Kodiaxe",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KodiaxeGH.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kodiaxe",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "KatanapelFP": {
+    "id": "KatanapelFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Katanapel",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KatanapelFP.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Katanapel",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "PyrogorDI": {
+    "id": "PyrogorDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pyrogor",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/PyrogorDI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pyrogor",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "DeceptnutPR": {
+    "id": "DeceptnutPR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Deceptnut",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DeceptnutPR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Deceptnut",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
