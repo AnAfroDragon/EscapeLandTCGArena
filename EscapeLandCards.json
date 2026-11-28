@@ -2786,6 +2786,26 @@
     ],
     "Set": "TGE"
   },
+    "DonKappaFPA": {
+    "id": "DonKappaFPA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "DonKappa",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonKappaFPA.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "DonKappa",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
     "NavitronRO": {
     "id": "NavitronRO",
     "isToken": false,
@@ -3015,6 +3035,26 @@
         "type": "Monster",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/PyrogorDI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pyrogor",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "PyrogorDIA": {
+    "id": "PyrogorDIA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pyrogor",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/PyrogorDIA.png",
         "isHorizontal": false
       }
     },
