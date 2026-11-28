@@ -2787,14 +2787,14 @@
     "Set": "TGE"
   },
     "DonKappaFPA": {
-    "id": "DonKappaFPA",
+    "id": "DonkappaFPA",
     "isToken": false,
     "face": {
       "front": {
         "name": "DonKappa",
         "type": "Legend",
         "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonKappaFPA.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFPA.png",
         "isHorizontal": false
       }
     },
@@ -3084,7 +3084,7 @@
     "Traits": [
       "Snugglers"
     ],
-    "Set": "TGE"
+    "Set": "FTM"
   },
     "BR1": {
     "id": "BR1",
