@@ -2787,14 +2787,14 @@
     "Set": "TGE"
   },
     "DonKappaFPA": {
-    "id": "DonkappaFPA",
+    "id": "DonKappaFPA",
     "isToken": false,
     "face": {
       "front": {
         "name": "DonKappa",
         "type": "Legend",
         "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFPA.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonKappaFPA.png",
         "isHorizontal": false
       }
     },
