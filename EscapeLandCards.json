@@ -3266,6 +3266,26 @@
     ],
     "Set": "TGE"
   },
+    "CoykoiFP": {
+    "id": "CoykoiFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Coykoi",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/CoykoiFP.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Coykoi",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
