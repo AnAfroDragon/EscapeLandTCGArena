@@ -2786,19 +2786,19 @@
     ],
     "Set": "TGE"
   },
-    "DonKappaFP": {
-    "id": "DonKappaFP",
+    "DonkappaFP": {
+    "id": "DonkappaFP",
     "isToken": false,
     "face": {
       "front": {
-        "name": "DonKappa",
+        "name": "Donkappa",
         "type": "Legend",
         "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonKappaFP.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFP.png",
         "isHorizontal": false
       }
     },
-    "name": "DonKappa",
+    "name": "Donkappa",
     "type": "Legend",
     "cost": 0,
     "Traits": [
@@ -2806,19 +2806,19 @@
     ],
     "Set": "TGE"
   },
-  "DonKappaFPA": {
-    "id": "DonKappaFPA",
+    "DonkappaFPA": {
+    "id": "DonkappaFPA",
     "isToken": false,
     "face": {
       "front": {
-        "name": "DonKappa",
+        "name": "Donkappa",
         "type": "Legend",
         "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonKappaFPA.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFPA.png",
         "isHorizontal": false
       }
     },
-    "name": "DonKappa",
+    "name": "Donkappa",
     "type": "Legend",
     "cost": 0,
     "Traits": [
