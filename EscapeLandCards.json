@@ -2463,6 +2463,26 @@
     ],
     "Set": "TGE"
   },
+  "HexlesGHA": {
+    "id": "HexlesGHA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Hexles",
+        "type": "Basic",
+        "cost": 3,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/HexlesGHA.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hexles",
+    "type": "Basic",
+    "cost": 3,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
    "CAC-5": {
     "id": "CAC-5",
     "isToken": false,
@@ -2786,7 +2806,7 @@
     ],
     "Set": "TGE"
   },
-    "DonKappaFPA": {
+  "DonKappaFPA": {
     "id": "DonKappaFPA",
     "isToken": false,
     "face": {
@@ -3085,6 +3105,86 @@
       "Snugglers"
     ],
     "Set": "FTM"
+  },
+    "AnemopopFP": {
+    "id": "AnemopopFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Anemopop",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/AnemopopFP.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Anemopop",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "AnemopopFPA": {
+    "id": "AnemopopFPA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Anemopop",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/AnemopopFPA.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Anemopop",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "MizuryuDR": {
+    "id": "MizuryuDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Mizuryu",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/MizuryuDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mizuryu",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "RabboltRB": {
+    "id": "RabboltRB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Rabbolt",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RabboltRB.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rabbolt",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
   },
     "BR1": {
     "id": "BR1",
