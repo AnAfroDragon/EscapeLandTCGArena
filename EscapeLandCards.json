@@ -2946,6 +2946,86 @@
     ],
     "Set": "TGE"
   },
+    "OvikinDI": {
+    "id": "OvikinDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ovikin",
+        "type": "Basic",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/OvikinDI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ovikin",
+    "type": "Basic",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "OuijawingGH": {
+    "id": "OuijawingGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ouijawing",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/OuijawingGH.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ouijawing",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "NukipowSN": {
+    "id": "NukipowSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Nukipow",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/NukipowSN.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nukipow",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "QuillfireSN": {
+    "id": "QuillfireSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Quillfire",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/QuillfireSN.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Quillfire",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
     "BeamoidRB": {
     "id": "BeamoidRB",
     "isToken": false,
