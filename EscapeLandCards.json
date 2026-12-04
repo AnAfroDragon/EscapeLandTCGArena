@@ -3286,6 +3286,46 @@
     ],
     "Set": "TGE"
   },
+    "QuetzalithDI": {
+    "id": "QuetzalithDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Quetzalith",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/QuetzalithDI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Quetzalith",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "ViperionDR": {
+    "id": "ViperionDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Viperion",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Viperion.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Viperion",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
