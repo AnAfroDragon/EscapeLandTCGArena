@@ -2766,6 +2766,26 @@
     ],
     "Set": "FTM"
   },
+    "DonkappaFP": {
+    "id": "DonkappaFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Donkappa",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFP.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Donkappa",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
     "Kitsunuri1": {
     "id": "Kitsunuri1",
     "isToken": false,
@@ -2843,26 +2863,6 @@
     "cost": 1,
     "Traits": [
       "Ghoulies"
-    ],
-    "Set": "TGE"
-  },
-    "DonkappaFP": {
-    "id": "DonkappaFP",
-    "isToken": false,
-    "face": {
-      "front": {
-        "name": "Donkappa",
-        "type": "Legend",
-        "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFP.png",
-        "isHorizontal": false
-      }
-    },
-    "name": "Donkappa",
-    "type": "Legend",
-    "cost": 0,
-    "Traits": [
-      "Fishpals"
     ],
     "Set": "TGE"
   },
