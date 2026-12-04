@@ -2766,15 +2766,15 @@
     ],
     "Set": "FTM"
   },
-    "DonkappaFP": {
-    "id": "DonkappaFP",
+    "DonkappaNFP": {
+    "id": "DonkappaNFP",
     "isToken": false,
     "face": {
       "front": {
         "name": "Donkappa",
         "type": "Legend",
         "cost": 0,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaFP.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DonkappaNFP.png",
         "isHorizontal": false
       }
     },
