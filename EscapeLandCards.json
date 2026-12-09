@@ -3326,6 +3326,66 @@
     ],
     "Set": "TGE"
   },
+    "RyudanciDR": {
+    "id": "RyudanciDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ryudanci",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RyudanciDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ryudanci",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "CluckatriceDR": {
+    "id": "CluckatriceDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Cluckatrice",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/CluckatriceDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Cluckatrice",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "Megacrush-9RO": {
+    "id": "Megacrush-9RO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Megacrush-9",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Megacrush-9RO.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Megacrush-9",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
