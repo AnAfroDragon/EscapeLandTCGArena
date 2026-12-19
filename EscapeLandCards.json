@@ -3626,6 +3626,26 @@
     ],
     "Set": "TGE"
   },
+    "DominorexDIFA": {
+    "id": "DominorexDIFA",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Dominorex",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DominorexDIFA.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dominorex",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
     "HydrasaurDI": {
     "id": "HydrasaurDI",
     "isToken": false,
