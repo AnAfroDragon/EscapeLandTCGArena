@@ -3826,6 +3826,26 @@
     ],
     "Set": "TGE"
   },
+    "ManowrathFP": {
+    "id": "ManowrathFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Manowrath",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ManowrathFP.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Manowrath",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
