@@ -21,7 +21,8 @@
       "type",
       "cost",
       "name",
-      "Traits"
+      "Traits",
+      "Set"
     ],
     "formats": [
              {
