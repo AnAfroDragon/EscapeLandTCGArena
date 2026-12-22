@@ -3766,6 +3766,66 @@
     ],
     "Set": "TGE"
   },
+    "Token2DI": {
+    "id": "Token2DI",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": "Dino Egg Token",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Token2DI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dino Egg Token",
+    "type": "Token",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "Token3DI": {
+    "id": "Token3DI",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": "Dino Egg Token",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Token3DI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dino Egg Token",
+    "type": "Token",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "Token4DI": {
+    "id": "Token4DI",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": "Dino Egg Token",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Token4DI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dino Egg Token",
+    "type": "Token",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
