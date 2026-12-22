@@ -3726,6 +3726,46 @@
     ],
     "Set": "TGE"
   },
+    "VengemimusDI": {
+    "id": "RapturionDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Rapturion",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RapturionDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rapturion",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "Token1DI": {
+    "id": "Token1DI",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": "Dino Egg Token",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Token1DI.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dino Egg Token",
+    "type": "Token",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
     "BR1": {
     "id": "BR1",
     "isToken": false,
