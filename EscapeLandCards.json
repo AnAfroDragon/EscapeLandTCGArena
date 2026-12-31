@@ -2791,10 +2791,30 @@
     "isToken": false,
     "face": {
       "front": {
-        "name": "Kitsunuri1",
+        "name": "Kitsunuri",
         "type": "Basic",
         "cost": 2,
-        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KitsunuriSNG.png",
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KitsunuriSNG.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kitsunuri",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "Kitsunuri1": {
+    "id": "Kitsunuri1",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Kitsunuri",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KitsunuriSNFA.png",
         "isHorizontal": false
       }
     },
@@ -2835,6 +2855,26 @@
         "type": "Monster",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Navitron.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Navitron",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+    },
+    "NavitronRO": {
+    "id": "NavitronRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Navitron",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/NavitronROFA.png",
         "isHorizontal": false
       }
     },
@@ -3335,6 +3375,26 @@
         "type": "Legend",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RyudanciDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ryudanci",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "RyudanciDR": {
+    "id": "RyudanciDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ryudanci",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RyudanciDRFA.png",
         "isHorizontal": false
       }
     },
