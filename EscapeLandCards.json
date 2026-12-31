@@ -2966,19 +2966,19 @@
     ],
     "Set": "TGE"
   },
-    "OuijawingGH": {
-    "id": "OuijawingGH",
+    "WejawingGH": {
+    "id": "WejawingGH",
     "isToken": false,
     "face": {
       "front": {
-        "name": "Ouijawing",
+        "name": "Wejawing",
         "type": "Legend",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/OuijawingGH.png",
         "isHorizontal": false
       }
     },
-    "name": "Ouijawing",
+    "name": "Wejawing",
     "type": "Legend",
     "cost": 0,
     "Traits": [
@@ -3691,7 +3691,7 @@
     "isToken": false,
     "face": {
       "front": {
-        "name": "PStylztro",
+        "name": "Stylztro",
         "type": "Legend",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/StylztroRB.png",
@@ -3843,6 +3843,847 @@
     "cost": 2,
     "Traits": [
       "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "AstroidRO": {
+    "id": "AstroidRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Astroid",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/AstroidRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Astroid",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "Augee-3RO": {
+    "id": "Augee-3RO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Augee-3",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Augee-3RO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Augee-3",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "BambuffSN": {
+    "id": "BambuffSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bambuff",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/BambuffSN.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bambuff",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "BountitronRO": {
+    "id": "BountitronRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bountitron",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/BountitronRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bountitron",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "BrimstompDI": {
+    "id": "BrimstompDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Brimstomp",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/BrimstompDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Brimstomp",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "CelerisaurDI": {
+    "id": "CelerisaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Celerisaur",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/CelerisaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Celerisaur",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "DimetronDI": {
+    "id": "DimetronDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Dimetron",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DimetronDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dimetron",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "DoomisaurDI": {
+    "id": "DoomisaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Doomisaur",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DoomisaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Doomisaur",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "Earl-XYZRO": {
+    "id": "Earl-XYZRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Earl-XYZ",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Earl-XYZRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Earl-XYZ",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "GogoramiFP": {
+    "id": "GogoramiFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Gogorami",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/GogoramiFP.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Gogorami",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "Golemax-QRO": {
+    "id": "Golemax-QRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Golemax-Q",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Golemax-QRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Golemax-Q",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "GrapplexRO": {
+    "id": "GrapplexRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Grapplex",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/GrapplexRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grapplex",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "GumbrawlRO": {
+    "id": "GumbrawlRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Gumbrawl",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/GumbrawlRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Gumbrawl",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "Hungry BonezGH": {
+    "id": "Hungry BonezGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Hungry Bonez",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Hungry BonezGH.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hungry Bonez",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "IronstarRO": {
+    "id": "IronstarRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ironstar",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/IronstarRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ironstar",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "ItchyosaurDI": {
+    "id": "ItchyosaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Itchyosaur",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ItchyosaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Itchyosaur",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "KarkaosGH": {
+    "id": "KarkaosGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Karkaos",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KarkaosGH.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Karkaos",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "KilnbotRO": {
+    "id": "KilnbotRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Kilnbot",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/KilnbotRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kilnbot",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "LaserhootRO": {
+    "id": "LaserhootRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Laserhoot",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/LaserhootRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Laserhoot",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "LavendrixDR": {
+    "id": "LavendrixDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Lavendrix",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/LavendrixDR.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Lavendrix",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "MedabotRO": {
+    "id": "MedabotRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Medabot",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/MedabotRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Medabot",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "OssyrixGH": {
+    "id": "OssyrixGH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ossyrix",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/OssyrixGH.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ossyrix",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "ParatuneDI": {
+    "id": "ParatuneDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Paratune",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ParatuneDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Paratune",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "PlessysaurDI": {
+    "id": "PlessysaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Plessysaur",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/PleassysaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Plessysaur",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "ProtowinkDI": {
+    "id": "ProtowinkDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Protowink",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ProtowinkDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Protowink",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "RhinodonDI": {
+    "id": "RhinodonDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Rhinodon",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/RhinodonDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rhinodon",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "SabersaurDI": {
+    "id": "SabersaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sabersaur",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/SabersaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sabersaur",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "Salvagex-7RB": {
+    "id": "Salvagex-7RB",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Salvagex-7",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/Salvagex-7.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Salvagex-7",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "ScythehornDI": {
+    "id": "ScythehornDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Scythehorn",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ScythehornDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Scythehorn",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "ShellikanFP": {
+    "id": "ShellikanFP",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shellikan",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ShellikanFP.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shellikan",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Fishpals"
+    ],
+    "Set": "TGE"
+  },
+    "ShellspikeDI": {
+    "id": "ShellspikeDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shellspike",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ShellspikeDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shellspike",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "SheeshpawSN": {
+    "id": "SheeshpawSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sheeshpaw",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/SheeshpawSN.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sheeshpaw",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "SockatronRO": {
+    "id": "SockatronRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sockatron",
+        "type": "Monster",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/SockatronRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sockatron",
+    "type": "Monster",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "SugarleepSN": {
+    "id": "SugarleepSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sugarleep",
+        "type": "Basic",
+        "cost": 2,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/SugarleepSN.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sugarleep",
+    "type": "Basic",
+    "cost": 2,
+    "Traits": [
+      "Snugglers"
+    ],
+    "Set": "TGE"
+  },
+    "TaikosaurDI": {
+    "id": "TaikosaurDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Taikosaurr",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/TaikosaurDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Taikosaur",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "TriarchonDI": {
+    "id": "TriarchonDI",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Triarchon",
+        "type": "Basic",
+        "cost": 3,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/TriarchonDI.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Triarchon",
+    "type": "Basic",
+    "cost": 3,
+    "Traits": [
+      "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "VectorexRO": {
+    "id": "VectorexRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Vectorex",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/VectorexRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Vectorex",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "WanderbotRO": {
+    "id": "WanderbotRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Wanderbot",
+        "type": "Basic",
+        "cost": 3,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/WanderbotRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wanderbot",
+    "type": "Basic",
+    "cost": 3,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "WispclawDI-GH": {
+    "id": "WispclawDI-GH",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Wispclaw",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/WispclawDI-GH.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wispclaw",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dinos",
+      "Ghoulies"
+    ],
+    "Set": "TGE"
+  },
+    "YoinktroRO": {
+    "id": "YoinktroRO",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Yoinktro",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/YoinktroRO.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Yoinktro",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Robots"
+    ],
+    "Set": "TGE"
+  },
+    "ZapsnekDR": {
+    "id": "ZapsnekDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Zapsnek",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ZapsnekDR.jpg",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zapsnek",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dragons"
+    ],
+    "Set": "TGE"
+  },
+    "FlypDR": {
+    "id": "FlypDR",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Flyp",
+        "type": "Basic",
+        "cost": 1,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/FlypDR.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Flyp",
+    "type": "Basic",
+    "cost": 1,
+    "Traits": [
+      "Dragons"
     ],
     "Set": "TGE"
   },
