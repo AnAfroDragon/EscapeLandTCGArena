@@ -2806,8 +2806,8 @@
     ],
     "Set": "TGE"
   },
-    "Kitsunuri1": {
-    "id": "Kitsunuri1",
+    "Kitsunuri1FA": {
+    "id": "Kitsunuri1FA",
     "isToken": false,
     "face": {
       "front": {
@@ -2866,8 +2866,8 @@
     ],
     "Set": "TGE"
     },
-    "NavitronRO": {
-    "id": "NavitronRO",
+    "NavitronROFA": {
+    "id": "NavitronROFA",
     "isToken": false,
     "face": {
       "front": {
@@ -3386,8 +3386,8 @@
     ],
     "Set": "TGE"
   },
-    "RyudanciDR": {
-    "id": "RyudanciDR",
+    "RyudanciDRFA": {
+    "id": "RyudanciDRFA",
     "isToken": false,
     "face": {
       "front": {
