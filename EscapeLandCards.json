@@ -4052,13 +4052,13 @@
     "face": {
       "front": {
         "name": "Doomisaur",
-        "type": "Monster",
+        "type": "Legend",
         "cost": 0,
         "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/DoomisaurDI.jpg",
         "isHorizontal": false
       }
     },
-    "name": "Doomisaur",
+    "name": "Legend",
     "type": "Monster",
     "cost": 0,
     "Traits": [
@@ -4403,6 +4403,26 @@
     "cost": 1,
     "Traits": [
       "Dinos"
+    ],
+    "Set": "TGE"
+  },
+    "ProwlrintSN": {
+    "id": "ProwlrintSN",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Prowlrint",
+        "type": "Legend",
+        "cost": 0,
+        "image": "https://anafrodragon.github.io/EscapeLandTCGArena/Images/ProwlrintSN.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Prowlrint",
+    "type": "Legend",
+    "cost": 0,
+    "Traits": [
+      "Snugglers"
     ],
     "Set": "TGE"
   },
