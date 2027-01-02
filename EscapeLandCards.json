@@ -4058,8 +4058,8 @@
         "isHorizontal": false
       }
     },
-    "name": "Legend",
-    "type": "Monster",
+    "name": "Doomisaur",
+    "type": "Legend",
     "cost": 0,
     "Traits": [
       "Dinos"
